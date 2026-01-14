@@ -1,0 +1,122 @@
+
+.checkout {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Arial", sans-serif;
+  transition: transform 0.3s ease;
+}
+
+.checkout:hover {
+  transform: translateY(-3px);
+}
+
+.checkout h2 {
+  text-align: center;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+.checkout h3 {
+  color: #333;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+.checkout form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.checkout form input {
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.checkout form input:focus {
+  outline: none;
+  border-color: #1266bf;
+  box-shadow: 0 0 6px rgba(7, 33, 61, 0.4);
+  background: #fff;
+}
+
+.checkout ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.checkout ul li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 5px;
+  border-bottom: 1px solid #ae5353;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.checkout button {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #8f3f3f;
+  background: #007bff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.checkout button:hover {
+  background: #112d4a;
+  transform: scale(1.02);
+}
+
+.checkout button:active {
+  transform: scale(0.98);
+}
+@media (max-width: 768px) {
+  .checkout {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .checkout form input {
+    font-size: 0.95rem;
+    padding: 10px 12px;
+  }
+
+  .checkout ul li {
+    font-size: 0.95rem;
+  }
+
+  .checkout button {
+    font-size: 1rem;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkout {
+    padding: 18px;
+  }
+
+  .checkout h2 {
+    font-size: 1.4rem;
+  }
+
+  .checkout button {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+}
